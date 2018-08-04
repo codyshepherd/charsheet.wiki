@@ -14,9 +14,11 @@ The sheet will be stored client-side (for now) using browser local storage.
 - Random stat generator
 - Ability to add new tabs up to some maximum
 - Export sheet data to JSON
+- Autofill of some sections based on stats/level - e.g. saving throws
 
 ## Future
 
 - Extensible sheet styles
 - Plug in to full-stack tool for campaign data and metadata
+- Table lookup for item/weapon selection
 
