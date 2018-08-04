@@ -15,6 +15,7 @@ The sheet will be stored client-side (for now) using browser local storage.
 - Ability to add new tabs up to some maximum
 - Export sheet data to JSON
 - Autofill of some sections based on stats/level - e.g. saving throws
+- Section for character portrait / drawings
 
 ## Future
 
